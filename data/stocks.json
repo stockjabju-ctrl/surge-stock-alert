@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12 10:42 KST",
-  "updated_at_iso": "2026-12-12T10:42:25.096543+09:00",
+  "updated_at": "2026-12-12 15:59 KST",
+  "updated_at_iso": "2026-12-12T15:59:52.756002+09:00",
   "next_update": "2026-12-12 17:30 KST",
   "threshold": 15.0,
   "total_scanned": 100,
   "surge_count": 5,
   "market": "해외주식",
   "source": "토스증권 해외주식 거래대금 상위",
-  "usd_krw": 1325.9100341796875,
+  "usd_krw": 1323.699951171875,
   "stocks": [
     {
       "rank": 5,
